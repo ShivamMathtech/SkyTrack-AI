@@ -1,0 +1,7 @@
+{
+  "model": "yolo11n.pt",
+  "confidence": 0.3,
+  "device": "auto",
+  "tracker": "bytetrack.yaml",
+  "camera_index": 0
+}
